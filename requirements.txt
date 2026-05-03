@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+joblib
+imbalanced-learn
+xgboost
+catboost
+customtkinter
+fpdf2
+tkinterdnd2
+matplotlib

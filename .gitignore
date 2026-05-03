@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local app/runtime outputs
+predictions.db
+reports/
+debug.log
+
+# PyInstaller/build outputs
+build/
+dist/
+*.spec~
+dist.zip
+*.exe
+
+# Editor/local files
+.vscode/
+.DS_Store
